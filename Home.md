@@ -9,3 +9,6 @@
 [4. What Design Principles Underlie LOWER?](#What Design Principles Underlie LOWER?)
 
 [5. How Does LOWER Accomplish Its Goals?](#How Does LOWER Accomplish Its Goals?)
+
+## What Is LOWER?
+------------------
