@@ -1,1 +1,5 @@
-Welcome to the lower wiki!
+1. What Is LOWER?
+2. What Is LOWER For?
+3. What Problem Does LOWER Solve?
+4. What Design Principles Underlie LOWER?
+5. How Does LOWER Accomplish Its Goals?
