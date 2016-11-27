@@ -21,3 +21,6 @@
 
 ### What Design Principles Underlie LOWER
 -----------------------------------------
+
+### How Does LOWER Accomplish Its Goals?
+----------------------------------------
