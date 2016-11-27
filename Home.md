@@ -10,6 +10,8 @@
 
 [5. How Does LOWER Accomplish Its Goals?](#How Does LOWER Accomplish Its Goals?)
 
+-----------------------
+
 ### What Is LOWER?
 ------------------
 
