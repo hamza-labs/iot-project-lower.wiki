@@ -10,5 +10,14 @@
 
 [5. How Does LOWER Accomplish Its Goals?](#How Does LOWER Accomplish Its Goals?)
 
-## What Is LOWER?
+### What Is LOWER?
 ------------------
+
+### What Is LOWER For
+---------------------
+
+### What Problem Does LOWER Solve
+---------------------------------
+
+### What Design Principles Underlie LOWER
+-----------------------------------------
