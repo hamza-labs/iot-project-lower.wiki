@@ -1,5 +1,7 @@
 ### Introductory Note
+The Introductory Note document define ....... 
 
+### Contents 
 1. Initial Demand 
 1. Reformulated Demand
 1. Technologies and tools 
