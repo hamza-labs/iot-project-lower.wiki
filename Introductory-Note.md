@@ -8,6 +8,7 @@ The Introductory Note document define .......
  1. Hardware Architecture 
  1. Network Architecture
  1. Lower Mobile Application 
+ 1. Energy Harvesting
 1. Team Members Tasks 
 1. Project Planning
 1. Scope Management
