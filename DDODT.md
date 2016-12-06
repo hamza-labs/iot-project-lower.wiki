@@ -6,6 +6,6 @@
 
  * To see the DDODT Document [DDODT.xlsx](https://github.com/m2ssio/lower/blob/master/phase%201%20Organisation.xlsx?raw=true)
 
-* For Password please contact : 
+* FOR PASSWORD PLEASE CONTACT
 
  * <siote.inc@gmail.com>
