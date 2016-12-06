@@ -6,16 +6,16 @@
 
 * ####The DDODT Document
 
- * [To see all about Lower DDODT document]()
+ * [Please click here to see all about Lower DDODT Document]()
 
 * ####The Introductory Note 
 
- * [To see all about Lower Introductory Note]()
+ * [Please click here to see all about Lower Introductory Note]()
 
 * ####The CDCF
 
- * [To see all about Lower CDCF document]()
+ * [Please click here to see all about Lower CDCF document]()
 
 * ####The CDCT
 
- * [To see all about Lower CDCT document]()
+ * [Please click here to see all about Lower CDCT document]()
