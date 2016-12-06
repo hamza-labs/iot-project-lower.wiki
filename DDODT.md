@@ -1,6 +1,6 @@
 * WHAT IS DDODT
 
-The DDODT Document define the different tools that we use for managing and planning tasks and describes team members roles. 
+ * The DDODT Document define the different tools that we use for managing and planning tasks and describes team members roles. 
 
 * DDODT CONTENTS 
 
