@@ -8,12 +8,16 @@ LOWER is a project that aims to explore the Physical and Network capacity of LoR
 
 ### The DDODT Document
 
-* To see all about Lower DDODT document()
+* [To see all about Lower DDODT document]()
 
 ### The Introductory Note 
 
 * [To see all about Lower Introductory Note]()
 
-### The 
+### The CDCF
 
-* [To see all about Lower DDODT document]()
+* [To see all about Lower CDCF document]()
+
+### The CDCT
+
+* [To see all about Lower CDCT document]()
