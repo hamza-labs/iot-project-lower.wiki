@@ -2,7 +2,7 @@
 
 * ####Welcome to (lower) LORA WIRELESS POWER Wiki
  
- * We look for more than the best 
+ * [We look for more than the best](http://www.hotelroomsearch.net/im/hotels/gr/the-best-17.png) 
 
 * ####The DDODT Document
 
