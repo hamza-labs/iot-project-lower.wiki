@@ -1,9 +1,9 @@
-### What IS DDODT?
+* What IS DDODT?
 
 The DDODT Document define the different tools that we use for managing and planning tasks and describes team members roles. 
 
-### DDODT Contents 
+* DDODT Contents 
 
-* To see the DDODT Document [DDODT.xlsx](https://github.com/m2ssio/lower/blob/master/phase%201%20Organisation.xlsx?raw=true)
+ * To see the DDODT Document [DDODT.xlsx](https://github.com/m2ssio/lower/blob/master/phase%201%20Organisation.xlsx?raw=true)
 
-* For Password please contact <siote.inc@gmail.com>
+ * For Password please contact <siote.inc@gmail.com>
