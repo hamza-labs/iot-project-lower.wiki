@@ -1,7 +1,7 @@
-![](http://cdn.shopify.com/s/files/1/0242/2943/files/lower-clothing-jeans-logo_medium_medium.jpg?7296)
+<img src="http://cdn.shopify.com/s/files/1/0242/2943/files/lower-clothing-jeans-logo_medium_medium.jpg?7296" width='150' >
 
-* ####Welcome to (lower) LORA WIRELESS POWER Wiki
- 
+### Welcome to lower Wiki
+------------------------ 
  * [We look for more than the best](http://www.hotelroomsearch.net/im/hotels/gr/the-best-17.png) 
 
 * ####The DDODT Document
