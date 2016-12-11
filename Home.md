@@ -2,8 +2,6 @@
 
 ### Welcome to lower Wiki
 ------------------------ 
- * [We look for more than the best](http://www.hotelroomsearch.net/im/hotels/gr/the-best-17.png) 
-
 * ####The DDODT Document
 
  * [Please click here to see all about Lower DDODT Document](https://github.com/m2ssio/lower/wiki/DDODT)
