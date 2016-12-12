@@ -7,13 +7,13 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 
 - [Initial Demand](#initial-demand)
 - [Reformulated Demand](#reformulated-demand)
-- [Lower Project Architecture](#lower project architecture)
-  * [Hardware Architecture](#hardware architecture)
-  * [Network Architecture](#network architecture)
-  * [Lower Mobile Application](#lower mobile application)
-  * [Energy Harvesting](#energy harvesting)
-- [Team Members Tasks](#team members tasks)
-- [Project Planning](#project planning)
+- [Lower Project Architecture](#lower-project-architecture)
+  * [Hardware Architecture](#hardware-architecture)
+  * [Network Architecture](#network-architecture)
+  * [Lower Mobile Application](#lower-mobile-application)
+  * [Energy Harvesting](#energy-harvesting)
+- [Team Members Tasks](#team-members-tasks)
+- [Project Planning](#project-planning)
 - [Glossary](#glossary)
 
 ## Initial Demand
