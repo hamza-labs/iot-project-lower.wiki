@@ -1,16 +1,22 @@
-### Introductory Note
-The Introductory Note document define ....... 
+## Introductory Note
 
-### Contents 
-1. Initial Demand 
-1. Reformulated Demand
-1. Lower Project Architecture
- 1. Hardware Architecture 
- 1. Network Architecture
- 1. Lower Mobile Application 
- 1. Energy Harvesting
-1. Team Members Tasks 
-1. Project Planning
-1. Scope Management
-1. Project Estimation
-1. Glossary
+The Introductory Note document define the first presentation done by the Client. 
+In this part, SIOTE Team formalizes the perimeter of the project by indicating the Study deadline and the project deadline. 
+
+## Table of Contents 
+
+- [Initial Demand](#initial demand)
+- [Reformulated Demand](#reformulated demand)
+- [Lower Project Architecture](#lower project architecture)
+  * [Hardware Architecture](#hardware architecture)
+  * [Network Architecture](#network architecture)
+  * [Lower Mobile Application](#lower mobile application)
+  * [Energy Harvesting](#energy harvesting)
+- [Team Members Tasks](#team members tasks)
+- [Project Planning](#project planning)
+- [Glossary](#glossary)
+
+## Initial Demand
+
+
+
