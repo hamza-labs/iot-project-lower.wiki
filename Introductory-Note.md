@@ -32,3 +32,9 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 - Condition certain tasks to the amount of energy on board
 
 ## Reformulated Demand
+
+.............................
+
+## Lower Project Architecture
+
+
