@@ -1,5 +1,5 @@
 * [Home](https://github.com/m2ssio/lower/wiki)
 * [DDODT](https://github.com/m2ssio/lower/wiki/DDODT)
-* [INTRODUCTORY NOTE](https://github.com/m2ssio/lower/wiki/Introductory-Note)
+* [IN](https://github.com/m2ssio/lower/wiki/Introductory-Note)
 * [CDCF](https://github.com/m2ssio/lower/wiki/CDCF)
 * [CDCT](https://github.com/m2ssio/lower/wiki/CDCT)
