@@ -12,8 +12,8 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
   * [Network Architecture](#network-architecture)
   * [Lower Mobile Application](#lower-mobile-application)
   * [Energy Harvesting](#energy-harvesting)
+- [Agile Project Planning](#project-planning)
 - [Team Members Tasks](#team-members-tasks)
-- [Project Planning](#project-planning)
 - [Glossary](#glossary)
 
 ## Initial Demand
