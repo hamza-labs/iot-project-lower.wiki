@@ -5,8 +5,8 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 
 ## Table of Contents 
 
-- [Initial Demand](#initial demand)
-- [Reformulated Demand](#reformulated demand)
+- [Initial Demand](#initial-demand)
+- [Reformulated Demand](#reformulated-demand)
 - [Lower Project Architecture](#lower project architecture)
   * [Hardware Architecture](#hardware architecture)
   * [Network Architecture](#network architecture)
