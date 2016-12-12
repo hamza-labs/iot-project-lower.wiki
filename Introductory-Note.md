@@ -18,5 +18,17 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 
 ## Initial Demand
 
+The initial demand presented by Mr. RACHEDI is design a gateway capable of adapting to the mode of communication as well as to the level of residual energy.
+
+- Deploy and Configure the LORA network (Gateway, nodes, server)
+- Measure and monitor the consumption of the bridge and the nodes
+- Define and implement various strategies to reduce consumption
+    - Decrease in frequency
+    - Standby
+    - Disable some devices
+    - Choice of communication protocol
+- Evaluate and integrate battery-powered and wireless power technologies
+- Making the nodes and gateway autonomous
+- Condition certain tasks to the amount of energy on board
 
 ## Reformulated Demand
