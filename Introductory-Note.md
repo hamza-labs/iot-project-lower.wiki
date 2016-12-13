@@ -16,6 +16,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 - [Team Members Tasks](#team-members-tasks)
 - [Acronym Key and Glossary Terms](#acronym-key-and-glossary-terms)
 
+--------------------
 > ### Initial Demand
 
 The initial demand presented by Mr. RACHEDI is design a gateway capable of adapting to the mode of communication as well as to the level of residual energy.
