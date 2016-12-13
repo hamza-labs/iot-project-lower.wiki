@@ -14,7 +14,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
   * [Energy Harvesting](#energy-harvesting)
 - [Agile Project Planning](#project-planning)
 - [Team Members Tasks](#team-members-tasks)
-- [Glossary](#glossary)
+- [Acronym Key and Glossary Terms](#acronym-key-and-glossary-terms)
 
 ## Initial Demand
 
@@ -36,5 +36,7 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 .............................
 
 ## Lower Project Architecture
+
+## Acronym Key and Glossary Terms
 
 
