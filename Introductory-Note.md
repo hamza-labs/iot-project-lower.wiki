@@ -56,8 +56,8 @@ For This part, we will use Modern DevOps Development Life Cycle
 | Name | Task & Role |
 | --- | --- |
 | Hamza 👦 | Software Solutions for the Lower Project, DevOps & Software Specialist
-| Assia 👧 | Hardware Solutions for the Lower Project |
-| Mouna 👩 | Network Solutions for the Lower Project |
+| Assia 👧 | Hardware Solutions for the Lower Project, IoT Engineer |
+| Mouna 👩 | Network Solutions for the Lower Project, Network & Telecommunication Searcher |
 
 ------------------------------------
 > ### Acronym Key and Glossary Terms
