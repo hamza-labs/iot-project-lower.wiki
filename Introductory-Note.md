@@ -59,6 +59,14 @@ For This part, we will use Modern DevOps Development Life Cycle
 ------------------------
 > ### Team Members Tasks
 
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+------------------------------------
+> ### Acronym Key and Glossary Terms
+
 | Term | Description |
 | --- | --- |
 | BLE | Bluetooth Low Energy is a Power-conserving variant of Bluetooth personal area network (PAN) technology, designed for use by Internet-connected machines and appliances |
@@ -73,11 +81,6 @@ For This part, we will use Modern DevOps Development Life Cycle
 | ZigBee | ZigBee is a mesh network specification for low-power wireless local area networks (WLANs) that cover a large area |
 | Arduino | Arduino is an open-source computer hardware and software company, project and user community that designs and manufactures microcontroller-based kits for building digital devices and interactive objects that can sense and control objects in the physical world |
 | Raspberry Pi | The Raspberry Pi is a series of credit card-sized single-board computers developed in the United Kingdom by the Raspberry Pi Foundation to promote the teaching of basic computer science in schools and in developing countries |
-
-------------------------------------
-> ### Acronym Key and Glossary Terms
-
-......
 
 -------------------------------------
 
