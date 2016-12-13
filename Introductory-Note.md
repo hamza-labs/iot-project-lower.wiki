@@ -1,9 +1,9 @@
-## What Is IN? 
+> ### What Is IN? 
 
 The Introductory Note document define the first presentation done by the Client. 
 In this part, SIOTE Team formalizes the perimeter of the project by indicating the Study deadline and the project deadline. 
 
-## Table of Contents 
+> ### Table of Contents 
 
 - [Initial Demand](#initial-demand)
 - [Reformulated Demand](#reformulated-demand)
@@ -16,7 +16,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 - [Team Members Tasks](#team-members-tasks)
 - [Acronym Key and Glossary Terms](#acronym-key-and-glossary-terms)
 
-## Initial Demand
+> ### Initial Demand
 
 The initial demand presented by Mr. RACHEDI is design a gateway capable of adapting to the mode of communication as well as to the level of residual energy.
 
@@ -31,12 +31,29 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 - Making the nodes and gateway autonomous
 - Condition certain tasks to the amount of energy on board
 
-## Reformulated Demand
+> ### Reformulated Demand
 
-.............................
+.....
 
-## Lower Project Architecture
+> ### Lower Project Architecture
 
-## Acronym Key and Glossary Terms
+.....
+
+
+> ### Agile Project Planning
+
+....
+
+> ### Team Members Tasks
+
+.....
+
+> ### Acronym Key and Glossary Terms
+
+.....
+
+> ### Acronym Key and Glossary Terms
+
+......
 
 
