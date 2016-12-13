@@ -56,14 +56,23 @@ For This part, we will use Modern DevOps Development Life Cycle
 <img src="http://blogs.bmc.com/wp-content/uploads/2015/10/OOPA-LOOP.png" width='400' >
 
 
-
-
-
 ------------------------
 > ### Team Members Tasks
 
-.....
-
+| Term | Description |
+| --- | --- |
+| BLE | Bluetooth Low Energy is a Power-conserving variant of Bluetooth personal area network (PAN) technology, designed for use by Internet-connected machines and appliances |
+| Gateway | A gateway is a network node connecting two networks that use different protocols |
+| LoRa Alliance | The LoRa Alliance is an open, non-profit organization dedicated to promoting the interoperability and standardization of low-power wide area network (LPWAN) technologies to drive implementation of the Internet of Things (IoT) |
+| mesh network | A mesh network is a local area network (LAN), wireless local area network (WLAN) or virtual LAN (VLAN) that employs one of two decentralized connection arrangements: full mesh topology or partial mesh topolog |
+| active sensor | An active sensor is a sensing device that requires an external source of power to operate; active sensors contrast with passive sensors, which simply detect and respond to some type of input from the physical environment |
+| sensor analytics | Sensor analytics is the statistical analysis of data that is created by wired or wireless sensors |
+| sensor data | Sensor data is the output of a device that detects and responds to some type of input from the physical environment. The output may be used to provide information or input to another system or to guide a process |
+| sensor hub | A sensor hub is a connection point for multiple sensors that uses a multipoint control unit (MCU), coprocessor or digital signal processor (DSP) to compile and process data gathered from those sensors |
+| smart sensor | A smart sensor is a device that takes input from the physical environment and uses built-in compute resources to perform predefined functions upon detection of specific input and then process data before passing it on |
+| ZigBee | ZigBee is a mesh network specification for low-power wireless local area networks (WLANs) that cover a large area |
+| Arduino | Arduino is an open-source computer hardware and software company, project and user community that designs and manufactures microcontroller-based kits for building digital devices and interactive objects that can sense and control objects in the physical world |
+| Raspberry Pi | The Raspberry Pi is a series of credit card-sized single-board computers developed in the United Kingdom by the Raspberry Pi Foundation to promote the teaching of basic computer science in schools and in developing countries |
 
 ------------------------------------
 > ### Acronym Key and Glossary Terms
