@@ -59,10 +59,11 @@ For This part, we will use Modern DevOps Development Life Cycle
 ------------------------
 > ### Team Members Tasks
 
-| Command | Description |
+| Name | Task & Role |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Hamza 👦 | *  |
+| Assia 👧 | * Show file differences that haven't been staged |
+| Mouna 👩 | * Show file differences that haven't been staged |
 
 ------------------------------------
 > ### Acronym Key and Glossary Terms
