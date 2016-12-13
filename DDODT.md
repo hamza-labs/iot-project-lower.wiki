@@ -4,8 +4,9 @@
 
 * ####DDODT Screenshot 
 
-<img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='150' >
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='500' />
+</p>
 
 * ####DDODT CONTENTS 
 
