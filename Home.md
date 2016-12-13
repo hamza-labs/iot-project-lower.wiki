@@ -18,3 +18,11 @@
 * ### The CDCT
 
  * [Please click here to see all about Lower CDCT document](https://github.com/m2ssio/lower/wiki/CDCT)
+
+* ### Bugs and Feedback
+ 
+ * For bugs, questions and discussions please use the [Github Issues](https://github.com/m2ssio/lower/issues).
+
+* ### Contact us
+ 
+ * at: <siote.inc@gmail.com>
