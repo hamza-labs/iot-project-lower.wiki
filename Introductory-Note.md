@@ -35,16 +35,15 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 -------------------------
 > ### Reformulated Demand
 
-.....
+..... 
 
 --------------------------------
 > ### Lower Project Architecture
 
-.....
-
+..... 
 
 ----------------------------
-> ### Agile Project Planning
+> ### Agile Project Planning 
 
 For This part, we will use Modern DevOps Development Life Cycle 
 
@@ -56,9 +55,9 @@ For This part, we will use Modern DevOps Development Life Cycle
 
 | Name | Task & Role |
 | --- | --- |
-| Hamza 👦 | *  |
-| Assia 👧 | * Show file differences that haven't been staged |
-| Mouna 👩 | * Show file differences that haven't been staged |
+| Hamza 👦 | Software Solutions for the Lower Project, DevOps & Software Specialist
+| Assia 👧 | Hardware Solutions for the Lower Project |
+| Mouna 👩 | Network Solutions for the Lower Project |
 
 ------------------------------------
 > ### Acronym Key and Glossary Terms
