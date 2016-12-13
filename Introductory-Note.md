@@ -1,7 +1,6 @@
 <p align="right">
   <img src="http://www.cashflows.com/images/getting-started.png" width='100' />
 </p>
-
 > ### What Is IN? 
 
 The Introductory Note document define the first presentation done by the Client. 
@@ -13,10 +12,6 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 - [Initial Demand](#initial-demand)
 - [Reformulated Demand](#reformulated-demand)
 - [Lower Project Architecture](#lower-project-architecture)
-  * [Hardware Architecture](#hardware-architecture)
-  * [Network Architecture](#network-architecture)
-  * [Lower Mobile Application](#lower-mobile-application)
-  * [Energy Harvesting](#energy-harvesting)
 - [Agile Project Planning](#project-planning)
 - [Team Members Tasks](#team-members-tasks)
 - [Acronym Key and Glossary Terms](#acronym-key-and-glossary-terms)
