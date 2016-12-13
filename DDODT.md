@@ -5,7 +5,7 @@
 * ####DDODT Screenshot 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='500' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='800' />
 </p>
 
 * ####DDODT CONTENTS 
