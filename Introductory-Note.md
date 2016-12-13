@@ -1,5 +1,6 @@
-<img src="http://www.cashflows.com/images/getting-started.png" width='150' >
-
+<p align="center">
+  <img src="http://www.cashflows.com/images/getting-started.png" width='150' />
+</p>
 
 > ### What Is IN? 
 
