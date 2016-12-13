@@ -1,7 +1,7 @@
-<img src="http://cdn.shopify.com/s/files/1/0242/2943/files/lower-clothing-jeans-logo_medium_medium.jpg?7296" width='150' >
+<img src="http://www.hersindex.com/wp-content/uploads/HERS_Index_Scores_the_Lower_the_Better.jpg" width='150' >
 
 ### Welcome to lower Wiki ... 
------------------------- 
+-----------------------------
 
 * ### The DDODT Document
 
