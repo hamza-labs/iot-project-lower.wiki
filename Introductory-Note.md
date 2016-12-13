@@ -47,7 +47,9 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 ----------------------------
 > ### Agile Project Planning
 
-....
+For This part, we will use modern DevOps Development Life Cycle 
+
+<img src="http://blogs.bmc.com/wp-content/uploads/2015/10/OOPA-LOOP.png" width='400' >
 
 ------------------------
 > ### Team Members Tasks
