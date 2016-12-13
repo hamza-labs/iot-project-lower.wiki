@@ -1,6 +1,4 @@
-<p align="right">
-  <img src="http://www.cashflows.com/images/getting-started.png" width='100' />
-</p>
+
 > ### What Is IN? 
 
 The Introductory Note document define the first presentation done by the Client. 
