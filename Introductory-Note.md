@@ -13,6 +13,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 - [Lower Project Components](#lower-project-components)
 - [Agile Project Planning](#agile-project-planning)
 - [Team Members Tasks](#team-members-tasks)
+- [Important Date](important-date)
 - [Acronym Key and Glossary Terms](#acronym-key-and-glossary-terms)
 - [Bugs and Feedback](#bugs-and-feedback)
 
@@ -127,6 +128,14 @@ Example of Issues Discussed for the last work
 | Hamza 👦 | Software & Agile Solutions for the Lower Project, DevOps & Soft Specialist
 | Assia 👧 | Hardware Solutions for the Lower Project, IoT Engineer |
 | Mouna 👩 | Network Solutions for the Lower Project, Network Searcher |
+
+------------------------
+### Important Date 
+
+| Task | Date |
+| --- | --- |
+| Project Deadline | 20 Mars 2017
+| Studies Deadline | 01 Mars 2017
 
 ------------------------------------
 ### Acronym Key and Glossary Terms
