@@ -10,7 +10,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 - [Initial Demand](#initial-demand)
 - [Reformulated Demand](#reformulated-demand)
 - [Lower Project Architecture](#lower-project-architecture)
-- [Lower Project Components](lower-project-components)
+- [Lower Project Components](#lower-project-components)
 - [Agile Project Planning](#agile-project-planning)
 - [Team Members Tasks](#team-members-tasks)
 - [Acronym Key and Glossary Terms](#acronym-key-and-glossary-terms)
