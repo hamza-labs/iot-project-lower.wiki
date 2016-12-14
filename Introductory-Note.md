@@ -87,6 +87,19 @@ To manage Lower Project, we will use the Modern DevOps Development Life Cycle
 
 * Plan : Using a smart Technology Trello, we are planning the lower project based on SPRINT. 
 
+Example 1 : Lower  Sprint 1 for DDODT 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lower%20sprint%201%20.png" width='800' />
+</p>
+
+Example 2 : Lower  Sprint 1 for The Introductory Note 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lower%20sprint%202.png" width='800' />
+</p>
+
+
 * Code : For coding we will use C or C++ for the Hardware like Arduino. For the application (End User) we will build and code an Hybride Application that can run on IOS & Android. 
 
 * Build : For building, we divide the Project to Small Part, because Big Project means Big Risk. That's Why we will have a lot Of SPRINT. 
