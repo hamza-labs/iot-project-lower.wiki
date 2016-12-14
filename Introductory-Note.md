@@ -1,9 +1,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/coollogo_com-29592102.png" width='500' />
 </p>
-
-> ### What Is IN? 
-
 The Introductory Note document define the first presentation done by the Client. 
 In this part, SIOTE Team formalizes the perimeter of the project by indicating the Study deadline and the project deadline. 
 
