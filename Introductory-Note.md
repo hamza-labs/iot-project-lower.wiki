@@ -85,6 +85,14 @@ To manage Lower Project, we will use the Modern DevOps Development Life Cycle
 
 <img src="http://blogs.bmc.com/wp-content/uploads/2015/10/OOPA-LOOP.png" width='400' >
 
+* Plan : 
+* Code :
+* Build :
+* Test : 
+* Release :
+* Deploy : 
+* Monitor : 
+
 ------------------------
 ### Team Members Tasks
 
