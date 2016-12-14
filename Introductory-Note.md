@@ -42,13 +42,18 @@ After the first meeting with the client,
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/in.png" width='800' />
 </p>
 
+------------------------------------------
+### Lower Project Architecture Description 
+
+The lower project is based on a simple idea : 
+
+
 ----------------------------
 ### Agile Project Planning 
 
 To manage Lower Project, we will use the Modern DevOps Development Life Cycle 
 
 <img src="http://blogs.bmc.com/wp-content/uploads/2015/10/OOPA-LOOP.png" width='400' >
-
 
 ------------------------
 ### Team Members Tasks
