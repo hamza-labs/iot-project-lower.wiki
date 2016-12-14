@@ -10,7 +10,6 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 - [Initial Demand](#initial-demand)
 - [Reformulated Demand](#reformulated-demand)
 - [Lower Project Architecture](#lower-project-architecture)
-- [Lower Project Architecture Description](lower-project-architecture-description)
 - [Lower Project Components](lower-project-components)
 - [Agile Project Planning](#agile-project-planning)
 - [Team Members Tasks](#team-members-tasks)
@@ -58,12 +57,7 @@ A third pillar of this project, is to store into a specific database, cross-refe
 <p align="center">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/in.png" width='800' />
 </p>
-
-------------------------------------------
-### Lower Project Architecture Description 
-
-The lower project is based on a simple idea : 
-
+ 
 ------------------------------------------
 ### Lower Project Components 
 
