@@ -63,6 +63,26 @@ A third pillar of this project, is to store into a specific database, cross-refe
 The lower project is based on a simple idea : 
 
 
+------------------------------------------
+### Lower Project Components 
+
+SioTe Team believe that The lower IoT project should be a Set of Several Components : 
+
+* Hardware (Arduino, Raspi)
+* Software
+ * Operating systems (Contiki, RIOT)
+ * Programming Languages (C, C++ ...)
+ * Frameworks (Apple HomeKit, Eclipse Smarthome, ....)
+ * Middleware's (I1820, DreamFactory, ....)
+* Libraries and Tools (Cylon.js, Node-RED, ....)
+* Miscellaneous (Amazon Dash, Freeboard, ...)
+* Protocols and Networks
+ * Physical layer (IEEE, BLE, LoRa Alliance, Sigfox, WiFi)
+ * Network / Transport layer (6LowPan, ZigBee Alliance, Z-Wave)
+ * Application layer (HTTP, Websocket, MQTT)
+* Technologies (NFC, OPC-UA, ....) 
+* Standards and Alliances (LoRa Alliance, Wi-Fi Alliance, Zigbee Alliance) 
+
 ----------------------------
 ### Agile Project Planning 
 
