@@ -17,3 +17,10 @@ The DDODT Document define the different tools that we use for managing & plannin
 * #### FOR PASSWORD PLEASE CONTACT
 
  * <siote.inc@gmail.com>
+
+### Bugs and Feedback
+* For bugs, questions and discussions please use the [Github Issues](https://github.com/m2ssio/lower/issues).
+
+
+* ### Contact us
+ * at: <siote.inc@gmail.com>
