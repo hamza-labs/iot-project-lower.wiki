@@ -85,13 +85,29 @@ To manage Lower Project, we will use the Modern DevOps Development Life Cycle
 
 <img src="http://blogs.bmc.com/wp-content/uploads/2015/10/OOPA-LOOP.png" width='400' >
 
-* Plan : 
-* Code :
+* Plan : Using a smart Technology Trello, we are planning the lower project based on SPRINT. 
+
+* Code : For coding we will use C or C++ for the Hardware like Arduino. For the application (End User) we will build and code an Hybride Application that can run on IOS & Android. 
+
 * Build :
+
+For building, we divide the Project to Small Part, because Big Project means Big Risk. That's Why we will have a lot Of SPRINT. 
+
 * Test : 
+
+We will Test our code in a different environment, Locally, in Test or Stage Environement and then in The production. 
+
 * Release :
+
+When The SPRINT is closed means the new version of the project is Released.
+
 * Deploy : 
+
+The release for Project or the different components build, we will Deploy to Production. 
+
 * Monitor : 
+
+For Monitoring, we are using GitHub Issues based on Test and Quality Feedback. 
 
 ------------------------
 ### Team Members Tasks
