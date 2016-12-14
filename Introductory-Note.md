@@ -112,6 +112,12 @@ Example 2 : Lower  Sprint 1 for The Introductory Note
 
 * Monitor : For Monitoring, we are using GitHub Issues based on Test and Quality Feedback. 
 
+Example of Issues Discussed for the last work 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/issues.png" width='800' />
+</p>
+
 ------------------------
 ### Team Members Tasks
 
