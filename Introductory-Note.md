@@ -5,7 +5,7 @@ The Introductory Note document define the first presentation done by the Client.
 In this part, SIOTE Team formalizes the perimeter of the project by indicating the Study deadline and the project deadline. 
 
 -----------------------
-> ### Table of Contents 
+### Table of Contents 
 
 - [Initial Demand](#initial-demand)
 - [Reformulated Demand](#reformulated-demand)
@@ -15,7 +15,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 - [Acronym Key and Glossary Terms](#acronym-key-and-glossary-terms)
 
 --------------------
-> ### Initial Demand
+### Initial Demand
 
 The initial demand presented by Mr. RACHEDI is design a gateway capable of adapting to the mode of communication as well as to the level of residual energy.
 
@@ -31,19 +31,19 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 - Condition certain tasks to the amount of energy on board
 
 -------------------------
-> ### Reformulated Demand
+### Reformulated Demand
 
 ..... 
 
 --------------------------------
-> ### Lower Project Architecture
+### Lower Project Architecture
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/in.png" width='800' />
 </p>
 
 ----------------------------
-> ### Agile Project Planning 
+### Agile Project Planning 
 
 For This part, we will use Modern DevOps Development Life Cycle 
 
@@ -51,7 +51,7 @@ For This part, we will use Modern DevOps Development Life Cycle
 
 
 ------------------------
-> ### Team Members Tasks
+### Team Members Tasks
 
 | Name | Task & Role |
 | --- | --- |
@@ -60,7 +60,7 @@ For This part, we will use Modern DevOps Development Life Cycle
 | Mouna 👩 | Network Solutions for the Lower Project, Network Searcher |
 
 ------------------------------------
-> ### Acronym Key and Glossary Terms
+### Acronym Key and Glossary Terms
 
 | Term | Description |
 | --- | --- |
