@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/ddodtlogo.png" width='400' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/ddodtlogo.png" width='350' />
 </p>
 The DDODT Document define the different tools that we use for managing & planning tasks and he describes team members roles. 
 
