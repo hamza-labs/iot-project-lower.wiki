@@ -89,25 +89,15 @@ To manage Lower Project, we will use the Modern DevOps Development Life Cycle
 
 * Code : For coding we will use C or C++ for the Hardware like Arduino. For the application (End User) we will build and code an Hybride Application that can run on IOS & Android. 
 
-* Build :
+* Build : For building, we divide the Project to Small Part, because Big Project means Big Risk. That's Why we will have a lot Of SPRINT. 
 
-For building, we divide the Project to Small Part, because Big Project means Big Risk. That's Why we will have a lot Of SPRINT. 
+* Test :  We will Test our code in a different environment, Locally, in Test or Stage Environement and then in The production. 
 
-* Test : 
+* Release : When The SPRINT is closed means the new version of the project is Released.
 
-We will Test our code in a different environment, Locally, in Test or Stage Environement and then in The production. 
+* Deploy :  The release for Project or the different components build, we will Deploy to Production. 
 
-* Release :
-
-When The SPRINT is closed means the new version of the project is Released.
-
-* Deploy : 
-
-The release for Project or the different components build, we will Deploy to Production. 
-
-* Monitor : 
-
-For Monitoring, we are using GitHub Issues based on Test and Quality Feedback. 
+* Monitor : For Monitoring, we are using GitHub Issues based on Test and Quality Feedback. 
 
 ------------------------
 ### Team Members Tasks
