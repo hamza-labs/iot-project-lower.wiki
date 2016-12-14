@@ -4,17 +4,17 @@
 The DDODT Document define the different tools that we use for managing & planning tasks and he describes team members roles. 
 
 
-### DDODT Screenshot 
+### DDoDT Screenshot 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='800' />
 </p>
 
-### DDODT CONTENTS 
+### DDoDT Contents
 
  * To see the DDODT Document [DDODT.xlsx](https://github.com/m2ssio/lower/blob/master/phase%201%20Organisation.xlsx?raw=true)
 
-### FOR PASSWORD PLEASE CONTACT
+### For Password Please Contact
 
  * <siote.inc@gmail.com>
 
