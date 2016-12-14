@@ -64,7 +64,6 @@ A third pillar of this project, is to store into a specific database, cross-refe
 
 The lower project is based on a simple idea : 
 
-
 ------------------------------------------
 ### Lower Project Components 
 
