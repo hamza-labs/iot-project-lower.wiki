@@ -139,6 +139,12 @@ Example 2 : Lower  Sprint 1 for The Introductory Note
 | Arduino | Arduino is an open-source computer hardware and software company, project and user community that designs and manufactures microcontroller-based kits for building digital devices and interactive objects that can sense and control objects in the physical world |
 | Raspberry Pi | The Raspberry Pi is a series of credit card-sized single-board computers developed in the United Kingdom by the Raspberry Pi Foundation to promote the teaching of basic computer science in schools and in developing countries |
 
--------------------------------------
+--------------------
+### Bugs and Feedback
+ * For bugs, questions and discussions please use the [Github Issues](https://github.com/m2ssio/lower/issues).
 
+-------------
+### Contact us
+ * at: <siote.inc@gmail.com>
 
+---------------------
