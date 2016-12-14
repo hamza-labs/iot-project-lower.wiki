@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='800' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/coollogo_com-29592102.png" width='150' />
 </p>
 
 > ### What Is IN? 
