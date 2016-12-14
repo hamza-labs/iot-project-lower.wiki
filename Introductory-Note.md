@@ -134,8 +134,8 @@ Example of Issues Discussed for the last work
 
 | Task | Date |
 | --- | --- |
-| Project Deadline | 20 Mars 2017
-| Studies Deadline | 01 Mars 2017
+| Studies Deadline :skull: | 01 Mars 2017
+| Project Deadline :skull: | 20 Mars 2017
 
 ------------------------------------
 ### Acronym Key and Glossary Terms
