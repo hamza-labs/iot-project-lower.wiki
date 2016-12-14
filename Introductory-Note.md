@@ -13,7 +13,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 - [Lower Project Components](#lower-project-components)
 - [Agile Project Planning](#agile-project-planning)
 - [Team Members Tasks](#team-members-tasks)
-- [Important Date](important-date)
+- [Important Date](#important-date)
 - [Acronym Key and Glossary Terms](#acronym-key-and-glossary-terms)
 - [Bugs and Feedback](#bugs-and-feedback)
 
