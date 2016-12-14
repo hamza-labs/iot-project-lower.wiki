@@ -38,7 +38,9 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 --------------------------------
 > ### Lower Project Architecture
 
-..... 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/ARCHI.png" width='500' />
+</p>
 
 ----------------------------
 > ### Agile Project Planning 
