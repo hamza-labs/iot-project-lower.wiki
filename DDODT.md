@@ -1,6 +1,8 @@
-* ####WHAT IS DDODT
+<p align="center">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/ddodtlogo.png" width='400' />
+</p>
 
- * The DDODT Document define the different tools that we use for managing & planning tasks and he describes team members roles. 
+The DDODT Document define the different tools that we use for managing & planning tasks and he describes team members roles. 
 
 * ####DDODT Screenshot 
 
