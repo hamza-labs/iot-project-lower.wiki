@@ -95,7 +95,7 @@ Example 1 : Lower  Sprint 1 for DDODT
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lower%20sprint%201%20.png" width='800' />
 </p>
 
-Example 2 : Lower  Sprint 1 for The Introductory Note 
+Example 2 : Lower  Sprint 2 for The Introductory Note 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lower%20sprint%202.png" width='800' />
