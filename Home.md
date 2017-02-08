@@ -7,7 +7,7 @@
 
  * [Please click here to see all about Lower DDODT Document](https://github.com/m2ssio/lower/wiki/DDODT)
 
-* ### The Introductory Note 
+* ### The Project Kick Off 
 
  * [Please click here to see all about Lower Introductory Note](https://github.com/m2ssio/lower/wiki/Introductory Note)
 
