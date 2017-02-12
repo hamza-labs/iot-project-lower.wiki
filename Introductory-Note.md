@@ -125,7 +125,7 @@ Example of Issues Discussed for the last work
 
 | Name | Task & Role |
 | --- | --- |
-| Hamza 👦 | Software & Agile Solutions for the Lower Project, DevOps & Soft Specialist
+| Hamza 👦 | Software & Agile Solutions for the Lower Project, DevOps Engineer |
 | Assia 👧 | Hardware Solutions for the Lower Project, IoT Engineer |
 | Mouna 👩 | Network Solutions for the Lower Project, Network Searcher |
 
