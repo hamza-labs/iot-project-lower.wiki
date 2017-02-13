@@ -2,4 +2,4 @@ Energy Consumption Model
 
 - Theoretical study
 
-- Pratical study
+- Practical study
