@@ -148,19 +148,19 @@ EEPROM is memory space that programmers can use to store long-term information.
 - Summary
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-summary.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-summary.png" width='500' />
 </p>
 
 - The Board
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-board.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-board.png" width='400' />
 </p>
 
 - Power Characteristics
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-power.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-power.png" width='500' />
 </p>
 
 ----------------------
