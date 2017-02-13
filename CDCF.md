@@ -12,9 +12,7 @@ This document define
 ### A. Modèle de Consommation D'énergie
 ---------------------------------------
 
-Objectif : Vérifier la Low Consumption
-
-1.1 Etude Théorique: 
+Objectif : Check the Hardwares Low Consumption
 
 1.1.1. Arduino Power Consumption
 
