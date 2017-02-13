@@ -1,8 +1,8 @@
 ### Energy Consumption Model 
 ------------------------
 
-This document describes the Theoretical and practical studies of the modules and sensors’ energy consumption.
-Objective : Check the Hardwares Low Consumption
+- This document describes the Theoretical and practical studies of the modules and sensors’ energy consumption.
+- Objective : Check the Hardwares Low Consumption
 
 ### Table of Contents
 -----------------
@@ -23,16 +23,42 @@ Practical study
 
 ------------------------------------------------
 
+### Theoretical study
+---------------------
+
+- CO2 Sensor 
 
 
 
 
-- Theoretical study
+- Temperature sensor
 
 
-- Practical study
 
-1. Arduino Power Consumption Normal & Sleep
+
+- LoRa Module
+
+
+
+
+
+- Arduino Power Consumption Normal & Sleep
+
+
+
+
+
+- How many sensors can be used on one Arduino?
+
+
+
+
+
+
+### Practical study
+-------------------
+
+#### Arduino Power Consumption Normal & Sleep
 
 About consumption, We took the time and performed the test, and found out how much current the Arduino UNO R3.
 
