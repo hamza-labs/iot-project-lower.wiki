@@ -55,6 +55,7 @@ The module features an onboard heater to ensure the sensor performs at the optim
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/co2-connecting.png" width='300' />
 </p>
 
+-------------------------
 
 #### 2. Temperature sensor
 
@@ -76,25 +77,51 @@ The module features an onboard heater to ensure the sensor performs at the optim
 
 - Usage
 
+Connecting GND to sensor GND.
+
+Connecting 5V to sensor VCC.
+
+Connecting a digital input to DATA.
+
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp-usage.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp-connec.png" width='300' />
 </p>
 
 
-
-
+----------------------------
 #### 3. LoRa Module
 
+- Module characteristics
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lora-module.png" width='300' />
+</p>
+
+- Power consumption features
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lora-power.png" width='300' />
+</p>
+
+- Usage
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lora-usage.png" width='300' />
+</p>
+
+- References
+
+http://www.libelium.com/downloads/documentation/waspmote_datasheet.pdf
 
 
-
-
+------------------------------------------------
 #### 4. Arduino Power Consumption Normal & Sleep
 
 
 
 
-
+--------------------------------------------------
 #### 5. How many sensors can be used on one Arduino?
 
 
@@ -105,6 +132,9 @@ The module features an onboard heater to ensure the sensor performs at the optim
 
 
 
+
+
+----------------------
 
 ### Practical study
 -------------------
