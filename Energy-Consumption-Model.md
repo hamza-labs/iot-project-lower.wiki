@@ -1,14 +1,28 @@
-Energy Consumption Model 
+### Energy Consumption Model 
 ------------------------
-- Objectif : Check the Hardwares Low Consumption
+- Objective : Check the Hardwares Low Consumption
 
-Table of Contents
+### Table of Contents
 -----------------
-Theoretical study
-- Arduino Power Consumption Normal & Sleep
 
+Theoretical study
+- CO2 Sensor 
+- Temperature sensor
+- LoRa Module
+- Arduino Power Consumption Normal & Sleep
+- How many sensors can be used on one Arduino?
 
 Practical study
+- CO2 Sensor 
+- Temperature sensor
+- LoRa Module
+- Arduino Power Consumption Normal & Sleep
+- How many sensors can be used on one Arduino?
+
+------------------------------------------------
+
+
+
 
 
 - Theoretical study
