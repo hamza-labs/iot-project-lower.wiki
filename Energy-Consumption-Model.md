@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/logo-energy-conso.png" width='200' />
+</p>
+
 ### Energy Consumption Model 
 ------------------------
 
