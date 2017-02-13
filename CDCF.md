@@ -76,7 +76,30 @@ Notice now with the LED off current came down by 2.2mA. If need to squezze the c
 
 - Custom Circuit board (codename OLGA)
 
+Now, let’s compare Arduino Uno with my custom board that I’m working on for a next kickstarter project to be launched by year’s end. Codename for that board is OLGA. Sign up to the mailing list to receive exclusive updates about that upcoming project. This will be a big one!
+
+This board is simply the Arduino chip running at 8MHz 3.3v, as opposed to Arduino UNO’s 5V 16MHz. It turns out there Arduino Pro runs at 8MHz 3.3V, so that may be the easy path for power draw reduction
+
+1456! big number! But notice I change the multimeter scale from mA to uA. So current went from 32mA to 1.4mA! Wow!
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/Custom%20Circuit%20board%20(codename%20OLGA)1.jpg" width='450' />
+</p>
+
+Power consumption using sample sleep code in my custom OLGA board. 3.3v 8Mhz. Led on.
+
+But wait. 1456uA was with one LED on – hard to see in the picture. Now with the LED off current is down to 495uA!
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/Custom%20Circuit%20board%20(codename%20OLGA)2.jpg" width='450' />
+</p>
+
+Power consumption using sample sleep code in my custom OLGA board. 3.3v 8Mhz. Led off.
+
 - Result Comparison
+
+In conclusion, an Arduino Uno R3 with no load draw 46.5mA and that maybe too high if you’re designing an battery powered application. Using the sleep code does give you a significant improvement. a 26% in battery consumption, but if you want to hit the jackpot you’ll need to take a different route: goto 3.3v and 8Mhz, as you see in my OLGA board. That route can yield to 97% improvement in current draw, which means better battery life.
+
 
 
 - Sleep Code
