@@ -1,6 +1,8 @@
 ### Energy Consumption Model 
 ------------------------
-- Objective : Check the Hardwares Low Consumption
+
+This document describes the Theoretical and practical studies of the modules and sensors’ energy consumption.
+Objective : Check the Hardwares Low Consumption
 
 ### Table of Contents
 -----------------
