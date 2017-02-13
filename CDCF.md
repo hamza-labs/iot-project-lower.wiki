@@ -119,5 +119,3 @@ In conclusion, an Arduino Uno R3 with no load draw 46.5mA and that maybe too hig
 
 
 
-### B. Modèle de Récupération d'énergie
----------------------------------------
