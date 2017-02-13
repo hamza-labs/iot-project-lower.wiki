@@ -1,9 +1,5 @@
-<p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/logo-energy-conso.png" width='200' />
-</p>
-
 ### Energy Consumption Model 
-------------------------
+---------------------------
 
 - This document describes the Theoretical and practical studies of the modules and sensors’ energy consumption.
 - Objective : Check the Hardwares Low Consumption
@@ -30,29 +26,80 @@ Practical study
 ### Theoretical study
 ---------------------
 
-- CO2 Sensor 
+#### 1. CO2 Sensor 
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/co2%20sensor.png" width='300' />
+</p>
+
+- Model: 
+
+CO2 Sensor (Arduino compatible) SKU:SEN0159  V 1.2
+
+- Description: 
+
+Easily measure carbon dioxide (CO2) levels with this Arduino-compatible sensor. 
+Based on the MG811 sensor, the output voltage is inversely proportional to the amount of CO2 in the area.
+We can use this sensor with any microcontroller that has an ADC range of 0~5V DC. 
+The module features an onboard heater to ensure the sensor performs at the optimum level. 
+
+- Specification:
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/spec-co2.png" width='700' />
+</p>
+
+- Connecting Diagram
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/co2-connecting.png" width='300' />
+</p>
+
+
+#### 2. Temperature sensor
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp.jpg" width='300' />
+</p>
+
+- Sensor characteristics
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp-carac.png" width='500' />
+</p>
+
+- Power consumption features
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp-power.png" width='500' />
+</p>
+
+- Usage
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp-usage.png" width='300' />
+</p>
 
 
 
 
-- Temperature sensor
-
-
-
-
-- LoRa Module
+#### 3. LoRa Module
 
 
 
 
 
-- Arduino Power Consumption Normal & Sleep
+#### 4. Arduino Power Consumption Normal & Sleep
 
 
 
 
 
-- How many sensors can be used on one Arduino?
+#### 5. How many sensors can be used on one Arduino?
+
+
+
+
 
 
 
