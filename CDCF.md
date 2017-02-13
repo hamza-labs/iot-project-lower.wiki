@@ -98,8 +98,11 @@ Power consumption using sample sleep code in my custom OLGA board. 3.3v 8Mhz. Le
 
 - Result Comparison
 
-In conclusion, an Arduino Uno R3 with no load draw 46.5mA and that maybe too high if you’re designing an battery powered application. Using the sleep code does give you a significant improvement. a 26% in battery consumption, but if you want to hit the jackpot you’ll need to take a different route: goto 3.3v and 8Mhz, as you see in my OLGA board. That route can yield to 97% improvement in current draw, which means better battery life.
+<p align="left">
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/Result%20Comparison.png" width='450' />
+</p>
 
+In conclusion, an Arduino Uno R3 with no load draw 46.5mA and that maybe too high if you’re designing an battery powered application. Using the sleep code does give you a significant improvement. a 26% in battery consumption, but if you want to hit the jackpot you’ll need to take a different route: goto 3.3v and 8Mhz, as you see in my OLGA board. That route can yield to 97% improvement in current draw, which means better battery life.
 
 
 - Sleep Code
