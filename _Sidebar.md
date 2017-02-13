@@ -3,3 +3,4 @@
 * [KICK OFF](https://github.com/m2ssio/lower/wiki/Introductory-Note)
 * [CDCF | CDCT](https://github.com/m2ssio/lower/wiki/CDCF)
 * [Energy-Consumption-Model](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
+* [Energy-Recovery-Model](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Model)
