@@ -114,12 +114,33 @@ Connecting a digital input to DATA.
 
 http://www.libelium.com/downloads/documentation/waspmote_datasheet.pdf
 
-
 ------------------------------------------------
 #### 4. Arduino Power Consumption Normal & Sleep
 
+Arduino Uno has 14 digital and 6 analog I/O pins. To answer this question, two variables should be determined:
 
+A.  The nature of the interface used by the sensor to connect to the arduino : I2C, analog, serial, SPI.
 
+If your sensor has an analog interface, you will need an analog input pin for each sensor.
+If your sensor has an I2C interface, you can have multiple devices sharing the same pins (a bus) provided that they have different I2C addresses (often configurable with jumpers on the device).
+If your sensor has an SPI interface, you can have multiple devices using the same pins (a bus), except that each will need a chip select PIN connected to a digital I/O pin on your Arduino so that it can 'select' each device.
+If your sensor has a serial interface, you can generally only have one device.
+Expansion modules can be added to the Arduino that will give extra analog pins or other communication interfaces.
+
+` In this configuration, we will need:
+
+Temperature sensor: using digital pin.
+CO2 sensor: using analog output.
+LoRa module: connected on one socket of the Multiprotocol Radio Shield.
+
+Since the usage of a limited number of sensors is needed, this does not cause any problem. `
+
+B.  The programming space on the arduino: whether the arduino have enough space to store and execute the codes of each sensor.
+
+There are three pools of memory in the microcontroller used on avr-based Arduino boards :
+Flash memory (program space), is where the Arduino sketch is stored.
+SRAM (static random access memory) is where the sketch creates and manipulates variables when it runs.
+EEPROM is memory space that programmers can use to store long-term information.
 
 --------------------------------------------------
 #### 5. How many sensors can be used on one Arduino?
