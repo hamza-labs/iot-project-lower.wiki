@@ -125,13 +125,15 @@ If your sensor has an SPI interface, you can have multiple devices using the sam
 If your sensor has a serial interface, you can generally only have one device.
 Expansion modules can be added to the Arduino that will give extra analog pins or other communication interfaces.
 
-` In this configuration, we will need:
+```sh
+In this configuration, we will need:
 
 Temperature sensor: using digital pin.
 CO2 sensor: using analog output.
 LoRa module: connected on one socket of the Multiprotocol Radio Shield.
 
-Since the usage of a limited number of sensors is needed, this does not cause any problem. `
+Since the usage of a limited number of sensors is needed, this does not cause any problem.
+```
 
 B.  The programming space on the arduino: whether the arduino have enough space to store and execute the codes of each sensor.
 
