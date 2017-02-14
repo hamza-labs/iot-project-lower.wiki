@@ -77,11 +77,9 @@ The module features an onboard heater to ensure the sensor performs at the optim
 
 - Usage
 
-Connecting GND to sensor GND.
-
-Connecting 5V to sensor VCC.
-
-Connecting a digital input to DATA.
+  - Connecting GND to sensor GND.
+  - Connecting 5V to sensor VCC.
+  - Connecting a digital input to DATA.
 
 
 <p align="left">
@@ -101,7 +99,7 @@ Connecting a digital input to DATA.
 - Power consumption features
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lora-power.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lora-power.png" width='500' />
 </p>
 
 - Usage
