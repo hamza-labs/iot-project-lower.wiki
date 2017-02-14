@@ -21,7 +21,6 @@ Practical study
 - Arduino Power Consumption Normal & Sleep
 - How many sensors can be used on one Arduino?
 
-------------------------------------------------
 
 ***********************
 Theoretical study
