@@ -8,11 +8,9 @@
 -----------------
 
 Theoretical study
-- CO2 Sensor 
-- Temperature sensor
-- LoRa Module
 - Arduino Power Consumption Normal & Sleep
-- How many sensors can be used on one Arduino?
+- Arduino + Lora RF 
+- Arduino + LORA RF + Sensors 
 
 Practical study
 - CO2 Sensor 
