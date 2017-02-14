@@ -23,7 +23,7 @@ Practical study
 
 
 ***********************
-Theoretical study
+### Theoretical study
 ***********************
 
 
@@ -168,7 +168,7 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
 </p>
 
 ***********************
-Practical study
+### Practical study
 ***********************
 
 - Arduino Power Consumption Normal & Sleep
