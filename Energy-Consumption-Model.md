@@ -175,7 +175,7 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
 
 About consumption, We took the time and performed the test, and found out how much current the Arduino UNO R3.
 
-- Setup the Arduino Uno Board
+  - Setup the Arduino Uno Board
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/Setup%20the%20Arduino%20Uno%20Board.png" width='450' />
@@ -183,7 +183,7 @@ About consumption, We took the time and performed the test, and found out how mu
 
 In our setup we soldered a wire into the fuse down from the USB connector. we ran that wire to the meter. It’s a inexpensive CEN-TECH  Digital Multimeter. The other lead from the meter we connected to computers USB port, which is 5v. we had a breaker board that help as to do the connections.
 
-- Measuring Current Draw
+  - Measuring Current Draw
 
 And the current is… 46.5mA
 
@@ -195,13 +195,13 @@ And the current is… 46.5mA
 Arduino UNO (at 16mhz, 5v)
 
 
-- Calculating the Arduino Power Consumption
+  - Calculating the Arduino Power Consumption
 
 Using the formula Power = Voltage x Current
 
 Power = 5v * 46.5mA = 232.5mW
 
-- Let’s put Arduino  to SLEEP
+  - Let’s put Arduino  to SLEEP
 
 Let’s take the same Arduino UNO and run the sleep code. The code I have wake up every few seconds upon Watchdog timer timeout and toggle the onboard “L” LED.
 
@@ -221,7 +221,7 @@ Arduino Uno running sleep code. Led is now off
 
 Notice now with the LED off current came down by 2.2mA. If need to squezze the current draw down, maybe you consider removing those two LEDs.
 
-- Custom Circuit board (codename OLGA)
+  - Custom Circuit board (codename OLGA)
 
 Now, let’s compare Arduino Uno with my custom board that I’m working on for a next kickstarter project to be launched by year’s end. Codename for that board is OLGA. Sign up to the mailing list to receive exclusive updates about that upcoming project. This will be a big one!
 
@@ -243,7 +243,7 @@ But wait. 1456uA was with one LED on – hard to see in the picture. Now with th
 
 Power consumption using sample sleep code in my custom OLGA board. 3.3v 8Mhz. Led off.
 
-- Result Comparison
+  - Result Comparison
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/Result%20Comparison.png" width='450' />
@@ -252,12 +252,12 @@ Power consumption using sample sleep code in my custom OLGA board. 3.3v 8Mhz. Le
 In conclusion, an Arduino Uno R3 with no load draw 46.5mA and that maybe too high if you’re designing an battery powered application. Using the sleep code does give you a significant improvement. a 26% in battery consumption, but if you want to hit the jackpot you’ll need to take a different route: goto 3.3v and 8Mhz, as you see in my OLGA board. That route can yield to 97% improvement in current draw, which means better battery life.
 
 
-- Sleep Code
+  - Sleep Code
 
 [To see source code that we use click here](https://github.com/m2ssio/lower/blob/master/src/arduino-Sleep-Code.c)
 
 
-- CO2 Sensor
+- Arduino + LORA RF CO2 Sensor
 
 .............
 
