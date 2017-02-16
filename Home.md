@@ -7,9 +7,9 @@
 
  * [Please click here to see all about Lower DDODT Document](https://github.com/m2ssio/lower/wiki/DDODT)
 
-* ### The Project Kick Off 
+* ### The Lower Project Kick Off 
 
- * [Please click here to see all about Lower Introductory Note](https://github.com/m2ssio/lower/wiki/Introductory Note)
+ * [Please click here to see all about Lower Project Kick Off](https://github.com/m2ssio/lower/wiki/Introductory Note)
 
 * ### The CDCF | CDCT Document
 
