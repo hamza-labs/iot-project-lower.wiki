@@ -11,10 +11,10 @@ LOWER is a project that aims to explore the Physical and Network capacity of LoR
 ----------------------
 * [DDODT](https://github.com/m2ssio/lower/wiki/DDODT)
 * [Lower Project Kick Off](https://github.com/m2ssio/lower/wiki/Introductory-Note)
-* [CDCF | CDCT](https://github.com/m2ssio/lower/wiki/CDCF)
 * [Energy-Consumption-Model](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
 * [Energy-Recovery-Model](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Model)
 * [Communication-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
+* [Web Server Hosting]()
 
 -----------------------
 ### Bugs and Feedback
