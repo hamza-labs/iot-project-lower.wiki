@@ -9,7 +9,7 @@
 ### Table of Contents
 ---------------------
 
-Theoretical study
+- Theoretical study
   - [CO2 Sensor]()  
   - [Temperature sensor]()
   - [LoRa Module]()
@@ -17,7 +17,7 @@ Theoretical study
   - [How many sensors can be used on one Arduino?]()
 
 
-Practical study
+- Practical study
   - [Arduino Power Consumption Normal & Sleep]()
   - [Arduino + LORA Module]()
   - [Arduino + LORA Module + CO2 Sensor + TMP Sensor] ()
