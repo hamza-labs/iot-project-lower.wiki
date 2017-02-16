@@ -4,3 +4,4 @@
 * [CDCF | CDCT](https://github.com/m2ssio/lower/wiki/CDCF)
 * [Energy-Consumption-Model](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
 * [Energy-Recovery-Model](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Model)
+* [Communication-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
