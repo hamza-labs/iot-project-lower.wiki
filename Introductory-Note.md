@@ -166,10 +166,11 @@ Example of Issues Discussed for the last work
 
 --------------------
 ### Bugs and Feedback
- * For bugs, questions and discussions please use the [Github Issues](https://github.com/m2ssio/lower/issues).
---------------------
+ 
+  * For bugs, questions and discussions please use the [Github Issues](https://github.com/m2ssio/lower/issues).
 
 -------------
 ### Contact us
- * at: <siote.inc@gmail.com>
---------------------
+-------------
+
+  * at: <siote.inc@gmail.com>
