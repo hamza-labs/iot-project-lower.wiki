@@ -6,6 +6,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 
 -----------------------
 ### Table of Contents 
+-----------------------
 
 - [Initial Demand](#initial-demand)
 - [Reformulated Demand](#reformulated-demand)
@@ -19,6 +20,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 
 --------------------
 ### Initial Demand
+--------------------
 
 The initial demand presented by Mr. RACHEDI is design a gateway capable of adapting to the mode of communication as well as to the level of residual energy.
 
@@ -35,6 +37,7 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 
 -------------------------
 ### Reformulated Demand
+--------------------
 
 A better understanding of the subject was intended by the first meeting with Mr. Badis. 
 First of all we exchanged about the use case of the project : Real time pollution tracking.
@@ -55,6 +58,7 @@ A third pillar of this project, is to store into a specific database, cross-refe
 
 --------------------------------
 ### Lower Project Architecture
+--------------------
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/in.png" width='800' />
@@ -62,6 +66,7 @@ A third pillar of this project, is to store into a specific database, cross-refe
  
 ------------------------------------------
 ### Lower Project Components 
+--------------------
 
 SioTe Team believe that The lower IoT project should be a Set of Several Components : 
 
@@ -82,6 +87,7 @@ SioTe Team believe that The lower IoT project should be a Set of Several Compone
 
 ----------------------------
 ### Agile Project Planning 
+--------------------
 
 To manage Lower Project, we will use the Modern DevOps Development Life Cycle 
 
@@ -122,6 +128,7 @@ Example of Issues Discussed for the last work
 
 ------------------------
 ### Team Members Tasks
+--------------------
 
 | Name | Task & Role |
 | --- | --- |
@@ -131,6 +138,7 @@ Example of Issues Discussed for the last work
 
 ------------------------
 ### Important Date 
+--------------------
 
 | Task | Date |
 | --- | --- |
@@ -139,6 +147,7 @@ Example of Issues Discussed for the last work
 
 ------------------------------------
 ### Acronym Key and Glossary Terms
+--------------------
 
 | Term | Description |
 | --- | --- |
@@ -158,9 +167,9 @@ Example of Issues Discussed for the last work
 --------------------
 ### Bugs and Feedback
  * For bugs, questions and discussions please use the [Github Issues](https://github.com/m2ssio/lower/issues).
+--------------------
 
 -------------
 ### Contact us
  * at: <siote.inc@gmail.com>
-
----------------------
+--------------------
