@@ -3,22 +3,20 @@
 ### Welcome to lower Wiki ... 
 -----------------------------
 
-* ### The DDODT Document
+* [HOME](https://github.com/m2ssio/lower/wiki)
+* [DDODT](https://github.com/m2ssio/lower/wiki/DDODT)
+* [KICK OFF](https://github.com/m2ssio/lower/wiki/Introductory-Note)
+* [CDCF | CDCT](https://github.com/m2ssio/lower/wiki/CDCF)
+* [Energy-Consumption-Model](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
+* [Energy-Recovery-Model](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Model)
+* [Communication-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
 
- * [Please click here to see all about Lower DDODT Document](https://github.com/m2ssio/lower/wiki/DDODT)
-
-* ### The Lower Project Kick Off 
-
- * [Please click here to see all about Lower Project Kick Off](https://github.com/m2ssio/lower/wiki/Introductory Note)
-
-* ### The CDCF | CDCT Document
-
- * [Please click here to see all about Lower CDCF document](https://github.com/m2ssio/lower/wiki/CDCF)
-
+-----------------------
 * ### Bugs and Feedback
  
  * For bugs, questions and discussions please use the [Github Issues](https://github.com/m2ssio/lower/issues).
 
+------------------
 * ### Contact us
  
  * at: <siote.inc@gmail.com>
