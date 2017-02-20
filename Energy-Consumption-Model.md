@@ -12,9 +12,9 @@
 
 - Theoretical study
   - [CO2 Sensor](#co2-sensor)  
-  - [Temperature sensor](#)
-  - [LoRa Module](#)
-  - [Arduino Power Consumption Normal & Sleep](#)
+  - [Temperature sensor](#temperature-sensor)
+  - [loRa module](#loRa-module)
+  - [Arduino Power Consumption Normal & Sleep](#arduino-power-consumption-normal-&-sleep)
   - [How many sensors can be used on one Arduino?](#)
 
 
