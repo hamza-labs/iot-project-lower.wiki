@@ -11,17 +11,17 @@
 ---------------------
 
 - Theoretical study
-  - [CO2 Sensor]()  
-  - [Temperature sensor]()
-  - [LoRa Module]()
-  - [Arduino Power Consumption Normal & Sleep]()
-  - [How many sensors can be used on one Arduino?]()
+  - [CO2 Sensor](#1.-CO2-Sensor)  
+  - [Temperature sensor](#)
+  - [LoRa Module](#)
+  - [Arduino Power Consumption Normal & Sleep](#)
+  - [How many sensors can be used on one Arduino?](#)
 
 
 - Practical study
-  - [Arduino Power Consumption Normal & Sleep]()
-  - [Arduino + LORA Module]()
-  - [Arduino + LORA Module + CO2 Sensor + TMP Sensor] ()
+  - [Arduino Power Consumption Normal & Sleep](#)
+  - [Arduino + LORA Module](#)
+  - [Arduino + LORA Module + CO2 Sensor + TMP Sensor] (#)
 
 -----------------------
 ### Theoretical study
