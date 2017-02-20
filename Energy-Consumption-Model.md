@@ -11,7 +11,7 @@
 ---------------------
 
 - Theoretical study
-  - [CO2 Sensor](#1.-CO2-Sensor)  
+  - [CO2 Sensor](#1.-co2-sensor)  
   - [Temperature sensor](#)
   - [LoRa Module](#)
   - [Arduino Power Consumption Normal & Sleep](#)
