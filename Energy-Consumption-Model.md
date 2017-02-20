@@ -27,7 +27,7 @@
 ### Theoretical study
 -----------------------
 
-#### 1. CO2 Sensor 
+#### CO2 Sensor 
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/co2%20sensor.png" width='300' />
@@ -58,7 +58,7 @@ The module features an onboard heater to ensure the sensor performs at the optim
 
 -------------------------
 
-#### 2. Temperature sensor
+#### Temperature sensor
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp.jpg" width='300' />
@@ -89,7 +89,7 @@ The module features an onboard heater to ensure the sensor performs at the optim
 
 
 ----------------------------
-#### 3. LoRa Module
+#### LoRa Module
 
 - Module characteristics
 
