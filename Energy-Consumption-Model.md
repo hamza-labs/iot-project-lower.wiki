@@ -14,7 +14,7 @@
   - [CO2 Sensor](#co2-sensor)  
   - [Temperature sensor](#temperature-sensor)
   - [loRa module](#loRa-module)
-  - [Arduino Power Consumption Normal & Sleep](#arduino-power-consumption-normal-&-sleep)
+  - [Arduino Power Consumption Normal and Sleep](#arduino-power-consumption-normal-and-sleep)
   - [How many sensors can be used on one Arduino?](#)
 
 
@@ -147,7 +147,7 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
 ```
 
 -----------------------------------------------
-#### 5. Arduino Power Consumption Normal & Sleep
+#### 5. Arduino Power Consumption Normal and Sleep
 
 - Summary
 
