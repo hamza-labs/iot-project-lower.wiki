@@ -19,8 +19,8 @@
 
 
 - Practical study
-  - [Arduino Power Consumption Normal & Sleep](#)
-  - [Arduino + LORA Module](#)
+  - [Arduino Power Consumption Normal and Sleep](#Arduino Power Consumption Normal and Sleep)
+  - [Arduino + LORA Module](#arduino-+-lora-module)
   - [Arduino + LORA Module + CO2 Sensor + TMP Sensor] (#)
 
 -----------------------
