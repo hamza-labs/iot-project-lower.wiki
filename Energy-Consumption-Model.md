@@ -15,7 +15,7 @@
   - [Temperature sensor](#temperature-sensor)
   - [loRa module](#loRa-module)
   - [Arduino Power Consumption Normal and Sleep](#arduino-power-consumption-normal-and-sleep)
-  - [How many sensors can be used on one Arduino?](#how-many-sensors-can-be-used-on-one-arduino?)
+  - [How many sensors can be used on one Arduino](#how-many-sensors-can-be-used-on-one-arduino)
 
 
 - Practical study
@@ -114,7 +114,7 @@ The module features an onboard heater to ensure the sensor performs at the optim
 http://www.libelium.com/downloads/documentation/waspmote_datasheet.pdf
 
 --------------------------------------------------
-#### How many sensors can be used on one Arduino?
+#### How many sensors can be used on one Arduino
 
 Arduino Uno has 14 digital and 6 analog I/O pins. To answer this question, two variables should be determined:
 
