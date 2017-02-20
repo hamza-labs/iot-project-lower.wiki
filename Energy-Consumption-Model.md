@@ -30,7 +30,7 @@
 #### CO2 Sensor 
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/co2%20sensor.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/co2%20sensor.png" width='300' />
 </p>
 
 - Model: 
@@ -47,13 +47,13 @@ The module features an onboard heater to ensure the sensor performs at the optim
 - Specification:
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/spec-co2.png" width='700' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/spec-co2.png" width='700' />
 </p>
 
 - Connecting Diagram
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/co2-connecting.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/co2-connecting.png" width='300' />
 </p>
 
 -------------------------
@@ -61,19 +61,19 @@ The module features an onboard heater to ensure the sensor performs at the optim
 #### Temperature sensor
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp.jpg" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp.jpg" width='300' />
 </p>
 
 - Sensor characteristics
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp-carac.png" width='500' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp-carac.png" width='500' />
 </p>
 
 - Power consumption features
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp-power.png" width='500' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp-power.png" width='500' />
 </p>
 
 - Usage
@@ -84,7 +84,7 @@ The module features an onboard heater to ensure the sensor performs at the optim
 
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/temp-connec.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp-connec.png" width='300' />
 </p>
 
 
@@ -94,13 +94,13 @@ The module features an onboard heater to ensure the sensor performs at the optim
 - Module characteristics
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lora-module.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/lora-module.png" width='300' />
 </p>
 
 - Power consumption features
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lora-power.png" width='500' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img /lora-power.png" width='500' />
 </p>
 
 - Usage
