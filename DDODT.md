@@ -7,7 +7,7 @@ The DDODT Document define the different tools that we use for managing & plannin
 ### DDoDT Screenshot 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='800' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='1200' />
 </p>
 
 ------------------
