@@ -106,7 +106,7 @@ The module features an onboard heater to ensure the sensor performs at the optim
 - Usage
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lora-usage.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/lora-usage.png" width='300' />
 </p>
 
 - References
