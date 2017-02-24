@@ -152,19 +152,19 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
 - Summary
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-summary.png" width='500' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/arduino-summary.png" width='500' />
 </p>
 
 - The Board
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-board.png" width='400' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/arduino-board.png" width='400' />
 </p>
 
 - Power Characteristics
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/arduino-power.png" width='700' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/arduino-power.png" width='700' />
 </p>
 
 -----------------------
