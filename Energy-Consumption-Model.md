@@ -32,14 +32,14 @@ Objective : Check the Hardwares Energy Consumption
 #### CO2 Sensor 
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/co2%20sensor.png" width='300' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/co2%20sensor.png" width='200' />
 </p>
 
- - Model: 
+- Model: 
 ```sh
 CO2 Sensor (Arduino compatible) SKU:SEN0159  V 1.2
 ```
- - Description: 
+- Description: 
 
 ```sh
 Easily measure carbon dioxide (CO2) levels with this Arduino-compatible sensor. 
@@ -47,6 +47,7 @@ Based on the MG811 sensor, the output voltage is inversely proportional to the a
 We can use this sensor with any microcontroller that has an ADC range of 0~5V DC. 
 The module features an onboard heater to ensure the sensor performs at the optimum level. 
 ```
+
 - Specification:
 
 <p align="left">
