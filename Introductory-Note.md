@@ -59,7 +59,7 @@ A third pillar of this project, is to store into a specific database, cross-refe
 
 --------------------------------
 ### Lower Project Architecture
---------------------
+--------------------------------
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/in.png" width='800' />
