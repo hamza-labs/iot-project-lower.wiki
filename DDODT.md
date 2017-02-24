@@ -11,7 +11,7 @@ The DDODT Document define the different tools that we use for managing & plannin
 | Tittle  | Name  | Role & Designation |
 | --- | --- | --- |
 | Project Name  | Lower | LORA WIRELESS POWER |
-| Teal Name | SIOTE | Smart Internet of Things Engineers |
+| Teal Name | SioTe | Smart Internet of Things Engineers |
 | Project Lead | Assia | Organization and Planification of Meetings and Work    |
 | The Responsable of Client Contact | Hamza |  Meetings, Discussions, Questions with the Client  |
 | The Responsable of Documentation Quality   | Mouna |  Legibility, uniformity, document template and reporting secretariat |
