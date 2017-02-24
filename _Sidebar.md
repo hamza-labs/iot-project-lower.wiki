@@ -10,8 +10,8 @@
 - [Energy-Recovery-Model](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Model)
 
 ### Network
--
--
+- [?????](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
+- [????](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
 
 ### Service 
 - [Communication-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
