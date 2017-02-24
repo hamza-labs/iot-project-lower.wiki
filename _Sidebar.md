@@ -3,7 +3,7 @@
 
 ### Deliverables 
 - [DDODT](https://github.com/m2ssio/lower/wiki/DDODT)
-- [KICK OFF](https://github.com/m2ssio/lower/wiki/Introductory-Note)
+- [Introductory-Note](https://github.com/m2ssio/lower/wiki/Introductory-Note)
 
 ### System 
 - [Energy-Consumption-Model](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
