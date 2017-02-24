@@ -34,9 +34,9 @@ The DDODT Document define the different tools that we use for managing & plannin
 
 | Full Name  | Email @dress  |
 | --- | --- |
-| Hamza EL GHOUJDAMI  | hamzaelghoujdami@gmail.com
-| Assia BAKRIM   | assia.bakrim@gmail.com
-| Mouna ESSGHAIER   | mouna.essghaier@gmail.com
+| Hamza El Ghoujdami  | hamzaelghoujdami@gmail.com
+| Assia Bakrim | assia.bakrim@gmail.com
+| Mouna Essghaier   | mouna.essghaier@gmail.com
 | Team Email | siote.inc@gmail.com
 | Client Email | hakim.badis@u-pem.com
 
