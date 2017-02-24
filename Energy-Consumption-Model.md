@@ -11,7 +11,6 @@
 ---------------------
 ## Table of Contents
 ---------------------
-
 - Theoretical study
   - [CO2 Sensor](#co2-sensor)  
   - [Temperature sensor](#temperature-sensor)
@@ -36,16 +35,17 @@
 </p>
 
 - Model: 
-
+```sh
 CO2 Sensor (Arduino compatible) SKU:SEN0159  V 1.2
-
+```
 - Description: 
 
+```sh
 Easily measure carbon dioxide (CO2) levels with this Arduino-compatible sensor. 
 Based on the MG811 sensor, the output voltage is inversely proportional to the amount of CO2 in the area.
 We can use this sensor with any microcontroller that has an ADC range of 0~5V DC. 
 The module features an onboard heater to ensure the sensor performs at the optimum level. 
-
+```
 - Specification:
 
 <p align="left">
@@ -79,11 +79,11 @@ The module features an onboard heater to ensure the sensor performs at the optim
 </p>
 
 - Usage
-
+```sh
   - Connecting GND to sensor GND.
   - Connecting 5V to sensor VCC.
   - Connecting a digital input to DATA.
-
+```
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp-connec.png" width='300' />
@@ -139,6 +139,7 @@ LoRa module: connected on one socket of the Multiprotocol Radio Shield.
 
 Since the usage of a limited number of sensors is needed, this does not cause any problem.
 ```
+
 ```sh
 B.  The programming space on the arduino: whether the arduino have enough space to store and execute the codes of each sensor.
 
