@@ -4,8 +4,7 @@
 ----------------------------
 
 ```sh
-This document describes the theoretical and practical studies of the modules
- and sensors’ energy consumption.
+This document describes the theoretical and practical studies of the modules and sensors’ energy consumption.
 Objective : Check the Hardwares Energy Consumption 
 ```
 
