@@ -1,13 +1,12 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/ddodtlogo.png" width='350' />
-</p>
+
 The DDODT Document define the different tools that we use for managing & planning tasks and he describes team members roles. 
 
 --------------------
 ### DDoDT Screenshot 
+--------------------
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/dddot.png" width='1200' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/dddot.png" width='1200' />
 </p>
 
 ------------------
