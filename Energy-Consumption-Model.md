@@ -35,11 +35,11 @@ Objective : Check the Hardwares Energy Consumption
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/co2%20sensor.png" width='300' />
 </p>
 
-- Model: 
+ - Model: 
 ```sh
 CO2 Sensor (Arduino compatible) SKU:SEN0159  V 1.2
 ```
-- Description: 
+ - Description: 
 
 ```sh
 Easily measure carbon dioxide (CO2) levels with this Arduino-compatible sensor. 
