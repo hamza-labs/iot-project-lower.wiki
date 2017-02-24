@@ -62,7 +62,7 @@ A third pillar of this project, is to store into a specific database, cross-refe
 --------------------
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/in.png" width='800' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/in.png" width='800' />
 </p>
  
 ------------------------------------------
@@ -99,13 +99,13 @@ To manage Lower Project, we will use the Modern DevOps Development Life Cycle
 Example 1 : Lower  Sprint 1 for DDODT 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lower%20sprint%201%20.png" width='800' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/lower%20sprint%201%20.png" width='800' />
 </p>
 
 Example 2 : Lower  Sprint 2 for The Introductory Note 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/lower%20sprint%202.png" width='800' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/lower%20sprint%202.png" width='800' />
 </p>
 
 
@@ -124,7 +124,7 @@ Example 2 : Lower  Sprint 2 for The Introductory Note
 Example of Issues Discussed for the last work 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/issues.png" width='800' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/issues.png" width='800' />
 </p>
 
 ------------------------
