@@ -1,10 +1,10 @@
 -------------------------
 ### The Introductory Note
 -------------------------
-
+```sh
 The Introductory Note document define the first presentation done by the Client. 
 In this part, SIOTE Team formalizes the perimeter of the project by indicating the Study deadline and the project deadline. 
-
+```
 -----------------------
 ### Table of Contents 
 -----------------------
@@ -22,7 +22,7 @@ In this part, SIOTE Team formalizes the perimeter of the project by indicating t
 --------------------
 ### Initial Demand
 --------------------
-
+```sh
 The initial demand presented by Mr. RACHEDI is design a gateway capable of adapting to the mode of communication as well as to the level of residual energy.
 
 - Deploy and Configure the LORA network (Gateway, nodes, server)
@@ -36,6 +36,7 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 - Making the nodes and gateway autonomous
 - Condition certain tasks to the amount of energy on board
 
+```
 -------------------------
 ### Reformulated Demand
 --------------------
