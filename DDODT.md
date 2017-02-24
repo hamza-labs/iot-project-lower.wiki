@@ -22,23 +22,31 @@ The DDODT Document define the different tools that we use for managing & plannin
 |  Technical Tools Assistant | Hamza, Assia, Mouna  |  Up to Date All Technical Documents  & Sites  |
 
 
-
 - DDODT 
 
+| Tools  | Function  | Final Choice | 
+| --- | --- | --- |
+| Confluence, GitHub, GitLab, Twiki, MediaWiki| Wiki and Source Control Management System | GitHub (Public and Free, Integration, Rich, Basic, Experience) |
+| Slack, Whatsaap, HipChat, Hangout | Agile Communication Team  | Slack (Free, Integration, Agile, Experience |
 
 - Team Members 
 
-| Task | Date |
+| Full Name  | Email @dress  |
 | --- | --- |
-| Studies Deadline :skull: | 01 Mars 2017
-| Project Deadline :skull: | 20 Mars 2017
+| Hamza EL GHOUJDAMI  | hamzaelghoujdami@gmail.com
+| Assia BAKRIM   | assia.bakrim@gmail.com
+| Mouna ESSGHAIER   | mouna.essghaier@gmail.com
+| Team Email | siote.inc@gmail.com
+| Client Email | hakim.badis@u-pem.com
 
 - Tools URLs
 
-| | |
+|Tool | URI|
 | --- | --- |
-|  | 
-|  | 
+| GitHub | https://github.com/m2ssio/lower |
+| Trello | https://trello.com/b/9OFDvhjm/4-lora-project |
+| Slack |  https://m2ssio.slack.com|
+| Drive | https://drive.google.com/drive/folders/0Bx9oNCvdRjmDU3pubXI5Nkg0LVU|
 
 ------------------
 ### DDoDT Contents
