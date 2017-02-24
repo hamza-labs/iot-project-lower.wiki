@@ -1,13 +1,15 @@
 
 ----------------------------
-### Introduction 
+## Introduction 
 ----------------------------
 
+```sh
 - This document describes the theoretical and practical studies of the modules and sensors’ energy consumption.
 - Objective : Check the Hardwares Low Consumption
+```
 
 ---------------------
-### Table of Contents
+## Table of Contents
 ---------------------
 
 - Theoretical study
@@ -24,7 +26,7 @@
   - [Arduino plus LORA Module plus CO2 Sensor plus TMP Sensor](#arduino-plus-lora-module-plus-co2-sensor-plus-tmp-sensor)
 
 -----------------------
-### Theoretical study
+## Theoretical study
 -----------------------
 
 #### CO2 Sensor 
@@ -168,7 +170,7 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
 </p>
 
 -----------------------
-### Practical study
+## Practical study
 -----------------------
 
 - Arduino Power Consumption Normal & Sleep
