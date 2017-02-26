@@ -1,8 +1,11 @@
 -------------------------
 ### The Introductory Note
 
+```
 The Introductory Note document define the first presentation done by the Client. 
-In this part, SioTe Team formalizes the perimeter of the project by indicating the Study deadline and the project deadline. 
+In this part, SioTe Team formalizes the perimeter of the project by indicating the Study deadline
+and the project deadline. 
+```
 
 -----------------------
 ### Table of Contents 
@@ -20,7 +23,9 @@ In this part, SioTe Team formalizes the perimeter of the project by indicating t
 --------------------
 ### Initial Demand
 
-The initial demand presented by Mr. RACHEDI is design a gateway capable of adapting to the mode of communication as well as to the level of residual energy.
+```
+The initial demand presented by Mr. RACHEDI is design a gateway capable 
+of adapting to the mode of communication as well as to the level of residual energy.
 
 - Deploy and Configure the LORA network (Gateway, nodes, server)
 - Measure and monitor the consumption of the bridge and the nodes
@@ -32,25 +37,56 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 - Evaluate and integrate battery-powered and wireless power technologies
 - Making the nodes and gateway autonomous
 - Condition certain tasks to the amount of energy on board
+```
 
 -------------------------
 ### Reformulated Demand
 
+```
 A better understanding of the subject was intended by the first meeting with Mr. Badis. 
 First of all we exchanged about the use case of the project : Real time pollution tracking.
 
-The main idea is embedding public bikes (Velib) or buses by sensors to track the CO2 level in different places in the city. The case of bikes is more interesting in two ways:
+The main idea is embedding public bikes (Velib) or buses by sensors to track the
+CO2 level in different places in the city. The case of bikes is more interesting in two ways:
 
-first, the energy needed by the sensor to function can be transformed from kinetic energy of pedaling the bike. This mean of transport also encourage people to travel with no impact on the environment, which is highly valuated in this project, as we will not be using batteries nor any external power to power up our devices.
-On another hand, people use bikes to travel to different places, hence we have cover different areas of the city. This is not the case for using buses, since the roadmap is already fixed.
+   First, the energy needed by the sensor to function can be transformed from
+kinetic energy of pedaling the bike. This mean of transport also encourage
+people to travel with no impact on the environment, which is highly valuated
+in this project, as we will not be using batteries nor any external power to power up our devices.
+   On another hand, people use bikes to travel to different places, hence we have
+cover different areas of the city. This is not the case for using buses, 
+since the roadmap is already fixed.
+```
 
-This use case fit perfectly to the expectations of the first subject handed to the SIOTE Team. It covers the use of pollution sensors, which are embedded on Arduinos, and mounted on Velibs around the city. In order to send messages to the network server, gateways must be implemented on Velib Terminals at different stations. Once the bike is parked, it can interact over the air with the gateway. If a bike passes by a gateway on the road, it can send periodically the pollution indicator measured. If not it waits to be parket to send all the informations to the gateway.
+```
+This use case fit perfectly to the expectations of the first subject handed to the SIOTE 
+Team. It covers the use of pollution sensors, which are embedded on Arduinos, and mounted on 
+Velibs around the city. In order to send messages to the network server, gateways must be 
+implemented on Velib Terminals at different stations. Once the bike is parked, it can interact 
+over the air with the gateway. If a bike passes by a gateway on the road, it can send periodically 
+the pollution indicator measured. If not it waits to be parket to send all the informations 
+to the gateway.
 
 Gateways are interconnected between them and to the network server by LoRa PHY.
+```
 
-One other aspect discussed is the technologies used in those communications. The physical layer of this scheme is going to be covered by Zigbee 802.15.4 paired to a gateway. In order to manage the MAC LAYER which handles the frame format, retransmissions and access to the medium as well as the integrity of the message checking, an effort must be deployed by the team to create a lightweight MAC layer that is controlling all the communications, but also takes into consideration the constraints of energy linked to this project model by reducing frame size, and turning OFF/ON devices or StandBy mode for less energy consumption.
+```
 
-A third pillar of this project, is to store into a specific database, cross-reference and evaluate the data retrieved based on the area where it was retrieved and the time of the measurement. After that, comes the part where a web portal or Android application must be deployed in order to connect and visualise the real-time measurement of CO2 levels across the city
+One other aspect discussed is the technologies used in those communications. 
+The physical layer of this scheme is going to be covered by Zigbee 802.15.4 paired 
+to a gateway. In order to manage the MAC LAYER which handles the frame format, 
+retransmissions and access to the medium as well as the integrity of the message
+checking, an effort must be deployed by the team to create a lightweight MAC layer 
+that is controlling all the communications, but also takes into consideration the 
+constraints of energy linked to this project model by reducing frame size, and 
+turning OFF/ON devices or StandBy mode for less energy consumption.
+
+A third pillar of this project, is to store into a specific database, cross-reference
+ and evaluate the data retrieved based on the area where it was retrieved and the time
+ of the measurement. After that, comes the part where a web portal or Android application
+ must be deployed in order to connect and visualise the real-time measurement of CO2 
+levels across the city
+```
 
 --------------------------------
 ### Lower Project Architecture
