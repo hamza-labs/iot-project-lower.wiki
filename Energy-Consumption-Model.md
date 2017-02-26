@@ -1,7 +1,6 @@
 
 ----------------------------
 ## Introduction 
-----------------------------
 
 ```sh
 This document describes the theoretical and practical studies of the modules
@@ -11,7 +10,7 @@ Objective : Check the Hardwares Energy Consumption
 
 ---------------------
 ## Table of Contents
----------------------
+
 - Theoretical study
   - [CO2 Sensor](#co2-sensor)  
   - [Temperature sensor](#temperature-sensor)
@@ -27,7 +26,6 @@ Objective : Check the Hardwares Energy Consumption
 
 -----------------------
 ## Theoretical study
------------------------
 
 #### CO2 Sensor 
 
@@ -60,8 +58,6 @@ The module features an onboard heater to ensure the sensor performs at the optim
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/co2-connecting.png" width='300' />
 </p>
 
--------------------------
-
 #### Temperature sensor
 
 <p align="left">
@@ -91,8 +87,6 @@ The module features an onboard heater to ensure the sensor performs at the optim
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp-connec.png" width='300' />
 </p>
 
-
-----------------------------
 #### LoRa Module
 
 - Module characteristics
@@ -117,7 +111,6 @@ The module features an onboard heater to ensure the sensor performs at the optim
 
 http://www.libelium.com/downloads/documentation/waspmote_datasheet.pdf
 
---------------------------------------------------
 #### How many sensors can be used on one Arduino
 
 Arduino Uno has 14 digital and 6 analog I/O pins. To answer this question, two variables should be determined:
@@ -151,7 +144,6 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
   - EEPROM is memory space that programmers can use to store long-term information.
 ```
 
------------------------------------------------
 #### Arduino Power Consumption Normal and Sleep
 
 - Summary
@@ -174,5 +166,4 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
 
 -----------------------
 ## Practical study
------------------------
 
