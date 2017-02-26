@@ -1,12 +1,11 @@
 -------------------------
 ### The Introductory Note
--------------------------
+
 The Introductory Note document define the first presentation done by the Client. 
 In this part, SioTe Team formalizes the perimeter of the project by indicating the Study deadline and the project deadline. 
 
 -----------------------
 ### Table of Contents 
------------------------
 
 - [Initial Demand](#initial-demand)
 - [Reformulated Demand](#reformulated-demand)
@@ -20,7 +19,7 @@ In this part, SioTe Team formalizes the perimeter of the project by indicating t
 
 --------------------
 ### Initial Demand
---------------------
+
 The initial demand presented by Mr. RACHEDI is design a gateway capable of adapting to the mode of communication as well as to the level of residual energy.
 
 - Deploy and Configure the LORA network (Gateway, nodes, server)
@@ -36,7 +35,6 @@ The initial demand presented by Mr. RACHEDI is design a gateway capable of adapt
 
 -------------------------
 ### Reformulated Demand
---------------------
 
 A better understanding of the subject was intended by the first meeting with Mr. Badis. 
 First of all we exchanged about the use case of the project : Real time pollution tracking.
@@ -54,10 +52,9 @@ One other aspect discussed is the technologies used in those communications. The
 
 A third pillar of this project, is to store into a specific database, cross-reference and evaluate the data retrieved based on the area where it was retrieved and the time of the measurement. After that, comes the part where a web portal or Android application must be deployed in order to connect and visualise the real-time measurement of CO2 levels across the city
 
-
 --------------------------------
 ### Lower Project Architecture
---------------------------------
+
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/in.png" width='800' />
@@ -65,7 +62,6 @@ A third pillar of this project, is to store into a specific database, cross-refe
  
 ------------------------------------------
 ### Lower Project Components 
---------------------
 
 SioTe Team believe that The lower IoT project should be a Set of Several Components : 
 
@@ -86,7 +82,6 @@ SioTe Team believe that The lower IoT project should be a Set of Several Compone
 
 ----------------------------
 ### Agile Project Planning 
---------------------
 
 To manage Lower Project, we will use the Modern DevOps Development Life Cycle 
 
@@ -127,7 +122,6 @@ Example of Issues Discussed for the last work
 
 ------------------------
 ### Team Members Tasks
---------------------
 
 | Name | Task & Role |
 | --- | --- |
@@ -137,7 +131,6 @@ Example of Issues Discussed for the last work
 
 ------------------------
 ### Important Date 
---------------------
 
 | Task | Date |
 | --- | --- |
@@ -146,7 +139,6 @@ Example of Issues Discussed for the last work
 
 ------------------------------------
 ### Acronym Key and Glossary Terms
---------------------
 
 | Term | Description |
 | --- | --- |
@@ -170,6 +162,6 @@ Example of Issues Discussed for the last work
 
 -------------
 ### Contact us
--------------
 
   * at: <siote.inc@gmail.com>
+-------------
