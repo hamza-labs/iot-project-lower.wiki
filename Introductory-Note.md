@@ -3,8 +3,8 @@
 
 ```
 The Introductory Note document define the first presentation done by the Client. 
-In this part, SioTe Team formalizes the perimeter of the project by indicating the Study deadline
-and the project deadline. 
+In this part, SioTe Team formalizes the perimeter of the project by indicating 
+the Study deadline and the project deadline. 
 ```
 
 -----------------------
@@ -25,7 +25,8 @@ and the project deadline.
 
 ```
 The initial demand presented by Mr. RACHEDI is design a gateway capable 
-of adapting to the mode of communication as well as to the level of residual energy.
+of adapting to the mode of communication as well as to the level of residual
+energy.
 
 - Deploy and Configure the LORA network (Gateway, nodes, server)
 - Measure and monitor the consumption of the bridge and the nodes
