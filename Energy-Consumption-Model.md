@@ -104,18 +104,28 @@ The module features an onboard heater to ensure the sensor performs at the optim
 
 http://www.libelium.com/downloads/documentation/waspmote_datasheet.pdf
 
+------------------------------------------------
 #### How many sensors can be used on one Arduino
 
-Arduino Uno has 14 digital and 6 analog I/O pins. To answer this question, two variables should be determined:
+```
+Arduino Uno has 14 digital and 6 analog I/O pins. 
+To answer this question, two variables should be determined:
+```
 
 ```sh
-A.  The nature of the interface used by the sensor to connect to the arduino : I2C, analog, serial, SPI.
-
-  - If your sensor has an analog interface, you will need an analog input pin for each sensor.
-  - If your sensor has an I2C interface, you can have multiple devices sharing the same pins (a bus) provided that they have different I2C addresses (often configurable with jumpers on the device).
-  - If your sensor has an SPI interface, you can have multiple devices using the same pins (a bus), except that each will need a chip select PIN connected to a digital I/O pin on your Arduino so that it can 'select' each device.
+A.  The nature of the interface used by the sensor to connect to the arduino:
+I2C, analog, serial, SPI.
+  - If your sensor has an analog interface, you will need an analog input 
+pin for each sensor.
+  - If your sensor has an I2C interface, you can have multiple devices sharing 
+the same pins (a bus) provided that they have different I2C addresses (often 
+configurable with jumpers on the device).
+  - If your sensor has an SPI interface, you can have multiple devices using the
+same pins (a bus), except that each will need a chip select PIN connected to a 
+digital I/O pin on your Arduino so that it can 'select' each device.
   - If your sensor has a serial interface, you can generally only have one device.
-  - Expansion modules can be added to the Arduino that will give extra analog pins or other communication interfaces.
+  - Expansion modules can be added to the Arduino that will give extra analog pins
+ or other communication interfaces.
 ```
 
 ```sh
