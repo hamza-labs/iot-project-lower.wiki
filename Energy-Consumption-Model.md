@@ -3,9 +3,8 @@
 ### Introduction 
 
 ```sh
-This document describes the theoretical and practical studies of the modules
-and sensors’ energy consumption.
-Objective : Check the Hardwares Energy Consumption 
+This document describes the theoretical studies of the modules and sensors’
+energy consumption and our objective is Checking the Hardwares Energy Consumption 
 ```
 
 ---------------------
