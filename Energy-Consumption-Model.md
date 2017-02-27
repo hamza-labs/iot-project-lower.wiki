@@ -12,7 +12,7 @@ consumption and our objective is Checking the Hardwares Energy Consumption
 
 - [CO2 Sensor](#co2-sensor)  
 - [Temperature sensor](#temperature-sensor)
-- [Lora module](#loRa-module)
+- [Lora module](#lora-module)
 - [Arduino Power Consumption Normal and Sleep](#arduino-power-consumption-normal-and-sleep)
 - [How many sensors can be used on one Arduino](#how-many-sensors-can-be-used-on-one-arduino)
 
