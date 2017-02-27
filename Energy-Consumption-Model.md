@@ -1,6 +1,6 @@
 
 ----------------------------
-## Introduction 
+### Introduction 
 
 ```sh
 This document describes the theoretical and practical studies of the modules
@@ -9,25 +9,16 @@ Objective : Check the Hardwares Energy Consumption
 ```
 
 ---------------------
-## Table of Contents
+### Table of Contents
 
-- Theoretical study
-  - [CO2 Sensor](#co2-sensor)  
-  - [Temperature sensor](#temperature-sensor)
-  - [Lora module](#loRa-module)
-  - [Arduino Power Consumption Normal and Sleep](#arduino-power-consumption-normal-and-sleep)
-  - [How many sensors can be used on one Arduino](#how-many-sensors-can-be-used-on-one-arduino)
-
-
-- Practical study
-  - [Arduino Power Consumption Normal and Sleep](#arduino-power-consumption-normal-and-sleep)
-  - [Arduino plus LORA Module](#arduino-plus-lora-module)
-  - [Arduino plus LORA Module plus CO2 Sensor plus TMP Sensor](#arduino-plus-lora-module-plus-co2-sensor-plus-tmp-sensor)
+- [CO2 Sensor](#co2-sensor)  
+- [Temperature sensor](#temperature-sensor)
+- [Lora module](#loRa-module)
+- [Arduino Power Consumption Normal and Sleep](#arduino-power-consumption-normal-and-sleep)
+- [How many sensors can be used on one Arduino](#how-many-sensors-can-be-used-on-one-arduino)
 
 -----------------------
-## Theoretical study
-
-#### CO2 Sensor 
+### CO2 Sensor 
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/co2%20sensor.png" width='200' />
@@ -58,7 +49,8 @@ The module features an onboard heater to ensure the sensor performs at the optim
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/co2-connecting.png" width='300' />
 </p>
 
-#### Temperature sensor
+-----------------------
+### Temperature sensor
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp.jpg" width='300' />
@@ -87,7 +79,8 @@ The module features an onboard heater to ensure the sensor performs at the optim
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp-connec.png" width='300' />
 </p>
 
-#### LoRa Module
+-----------------------
+### LoRa Module
 
 - Module characteristics
 
@@ -143,8 +136,8 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
   - SRAM (static random access memory) is where the sketch creates and manipulates variables when it runs.
   - EEPROM is memory space that programmers can use to store long-term information.
 ```
-
-#### Arduino Power Consumption Normal and Sleep
+-----------------------
+### Arduino Power Consumption Normal and Sleep
 
 - Summary
 
@@ -164,6 +157,4 @@ There are three pools of memory in the microcontroller used on avr-based Arduino
   <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/arduino-power.png" width='700' />
 </p>
 
------------------------
-## Practical study
-
+----------------------
