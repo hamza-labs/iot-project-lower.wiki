@@ -4,7 +4,7 @@
 
 ```sh
 This document describes the theoretical study of the modules and sensors energy
- consumption and our objective is Checking the Hardwares Energy Consumption 
+consumption and our objective is Checking the Hardwares Energy Consumption 
 ```
 
 ---------------------
