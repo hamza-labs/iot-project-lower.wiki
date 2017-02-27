@@ -6,10 +6,10 @@
 - [Introductory-Note](https://github.com/m2ssio/lower/wiki/Introductory-Note)
 
 ### System 
-- [Theoretical-Energy-Consumption](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
-- [Practical-Energy-Consumption](https://github.com/m2ssio/lower/wiki/Practical-Energy-Consumption)
-- [Theoretical-Energy-Recovery](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Model)
-- [Practical-Energy-Recovery](https://github.com/m2ssio/lower/wiki/Practical-Energy-Recovery)
+- [Energy-Consumption-Th](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
+- [Energy-Consumption-Prac](https://github.com/m2ssio/lower/wiki/Practical-Energy-Consumption)
+- [Energy-Recovery-Th](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Th)
+- [Energy-Recovery-Prac](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Prac)
 
 ### Network
 - [?????](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
