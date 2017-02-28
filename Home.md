@@ -24,6 +24,24 @@ using external autonomous power suppliers.
 * [Communication-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
 * [Web Server Hosting]()
 
+### Deliverables 
+- [DDODT](https://github.com/m2ssio/lower/wiki/DDODT)
+- [Introductory-Note](https://github.com/m2ssio/lower/wiki/Introductory-Note)
+
+### System 
+- [Energy-Consumption-Theoritical](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
+- [Energy-Consumption-Practical](https://github.com/m2ssio/lower/wiki/Practical-Energy-Consumption)
+- [Energy-Recovery-Theoritical](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Th)
+- [Energy-Recovery-Practical](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Prac)
+
+### Network
+- [?????](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
+- [????](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
+
+### Service 
+- [Communication-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
+- [Web-Server-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
+
 -----------------------
 ### Bugs and Feedback
 
