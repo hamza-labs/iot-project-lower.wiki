@@ -64,7 +64,7 @@ The module features an onboard heater to ensure the sensor performs at the optim
 - Power consumption features
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/temp-power.png" width='500' />
+  <img src="https://raw.githubusercontent.com/m2ssio/lower/master/img/https://raw.githubusercontent.com/m2ssio/lower/master/img/power)lora.png" width='500' />
 </p>
 
 - Usage
