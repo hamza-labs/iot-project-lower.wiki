@@ -2,6 +2,7 @@
 
 -----------------------------
 ### Welcome to lower Wiki ... 
+-----------------------------
 
 ```
 LOWER is a project that aims to explore the Physical and Network capacity
@@ -16,6 +17,7 @@ using external autonomous power suppliers.
 
 ----------------------
 ### Table of Contents
+-----------------------------
 
 #### Deliverables 
 - [DDODT](https://github.com/m2ssio/lower/wiki/DDODT)
@@ -37,11 +39,13 @@ using external autonomous power suppliers.
 
 -----------------------
 ### Bugs and Feedback
+-----------------------------
 
  * For bugs, questions and discussions please use the [Github Issues](https://github.com/m2ssio/lower/issues).
 
 ---------------------
 ### Contact us
+-----------------------------
 
  * at: <siote.inc@gmail.com>
 
