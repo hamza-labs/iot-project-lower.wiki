@@ -29,10 +29,6 @@ using external autonomous power suppliers.
 - [Energy-Recovery-Theoritical](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Th)
 - [Energy-Recovery-Practical](https://github.com/m2ssio/lower/wiki/Energy-Recovery-Prac)
 
-#### Network
-- [?????](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
-- [????](https://github.com/m2ssio/lower/wiki/Energy-Consumption-Model)
-
 #### Service 
 - [Communication-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
 - [Web-Server-Module](https://github.com/m2ssio/lower/wiki/Communication-Module)
